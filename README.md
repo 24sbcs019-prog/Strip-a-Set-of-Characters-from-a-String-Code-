@@ -1,0 +1,1 @@
+# Strip-a-Set-of-Characters-from-a-String-Code-
